@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/earth-site/static/css/main.9cba7e8e.css",
+    "main.js": "/earth-site/static/js/main.5dda5620.js",
+    "index.html": "/earth-site/index.html",
+    "main.9cba7e8e.css.map": "/earth-site/static/css/main.9cba7e8e.css.map",
+    "main.5dda5620.js.map": "/earth-site/static/js/main.5dda5620.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9cba7e8e.css",
+    "static/js/main.5dda5620.js"
+  ]
+}

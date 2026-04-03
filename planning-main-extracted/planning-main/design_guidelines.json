@@ -1,0 +1,119 @@
+{
+  "theme_and_archetype": {
+    "theme": "DARK",
+    "archetype": "5 (Jewel & Luxury) with a Custom 'Soft Universe' Twist",
+    "description": "A deeply personal, dreamy universe. Combines the infinite depth of space (midnight aubergine base) with soft, glowing cinematic lighting in pink and purple tones. It must feel premium, emotionally comforting, and entirely distinct from corporate productivity tools.",
+    "file_type_restriction": "Ensure all code generated uses .js and .jsx extensions ONLY, not .ts/.tsx."
+  },
+  "colors": {
+    "background": {
+      "main": "#07030A",
+      "surface": "rgba(255, 255, 255, 0.03)",
+      "surface_hover": "rgba(255, 255, 255, 0.06)",
+      "gradient_overlay": "radial-gradient(circle at 50% 0%, rgba(216, 180, 226, 0.15) 0%, rgba(7, 3, 10, 0) 70%)"
+    },
+    "brand": {
+      "primary": "#D8B4E2",
+      "secondary": "#FFA3C5",
+      "accent": "#B6A1F2"
+    },
+    "text": {
+      "primary": "#FFFFFF",
+      "secondary": "rgba(255, 255, 255, 0.7)",
+      "tertiary": "rgba(255, 255, 255, 0.4)"
+    },
+    "borders": {
+      "default": "rgba(255, 255, 255, 0.08)",
+      "highlight": "rgba(216, 180, 226, 0.3)"
+    },
+    "status": {
+      "success": "#A8E6CF",
+      "warning": "#FFD3B6",
+      "error": "#FF8B94"
+    }
+  },
+  "typography": {
+    "font_family": {
+      "heading": "Outfit, sans-serif",
+      "body": "Manrope, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "scale": {
+      "h1": "text-5xl sm:text-6xl tracking-tight font-light",
+      "h2": "text-3xl sm:text-4xl tracking-tight font-light",
+      "h3": "text-2xl font-light",
+      "h4": "text-xl font-normal",
+      "body": "text-base font-normal leading-relaxed",
+      "caption": "text-sm uppercase tracking-[0.2em] font-medium"
+    },
+    "rules": [
+      "No Inter or generic sans for headings.",
+      "Use font-light for headings to create an airy, ethereal feel.",
+      "Never center paragraphs, only headings if needed for balance.",
+      "Large text must always have tracking-tight."
+    ]
+  },
+  "spacing_and_layout": {
+    "philosophy": "Generous Spacing. Let the UI breathe like a peaceful universe.",
+    "grid_system": "Bento Grid Protocol - MODE A (The 'Tetris' Grid for emotional impact)",
+    "container_padding": "p-8 md:p-12",
+    "gap_strategy": "gap-8 or gap-12",
+    "layout_rules": [
+      "Avoid strict symmetrical rows. Mix tall, wide, and square elements.",
+      "Use massive negative space. Empty areas are a feature.",
+      "Do not use generic Bootstrap columns.",
+      "Grid items MUST be direct children of the grid container."
+    ]
+  },
+  "surface_styles": {
+    "primary_containers": {
+      "type": "Glassmorphism (The Crystal Variant)",
+      "classes": "bg-white/[0.03] backdrop-blur-2xl border border-white/[0.08] shadow-[0_8px_32px_rgba(0,0,0,0.4)]",
+      "hover_classes": "hover:bg-white/[0.06] hover:border-white/[0.15] transition-all duration-500 ease-out"
+    },
+    "buttons": {
+      "primary": "bg-gradient-to-r from-[#D8B4E2] to-[#FFA3C5] text-black font-medium rounded-full px-8 py-3 hover:shadow-[0_0_20px_rgba(216,180,226,0.4)] transition-all",
+      "secondary": "bg-white/[0.05] border border-white/[0.1] text-white rounded-full px-8 py-3 hover:bg-white/[0.1] backdrop-blur-md transition-all"
+    },
+    "inputs": "bg-black/50 border border-white/[0.1] rounded-xl focus:border-[#D8B4E2] focus:ring-1 focus:ring-[#D8B4E2] transition-all"
+  },
+  "motion_and_interactions": {
+    "page_transitions": "Sleek fade-ins using Framer Motion (initial opacity 0, y 20).",
+    "hover_states": "Soft, 500ms ease-out transitions. Never sharp or immediate.",
+    "custom_elements": {
+      "orb_timer": "Pure CSS/Framer Motion glowing glassmorphic sphere with rotating inner gradient and drop-shadow glow.",
+      "memory_stars": "Floating particles using framer-motion looping animations (y-axis drift).",
+      "background_glow": "Slowly breathing radial gradients (CSS keyframes pulse opacity)."
+    }
+  },
+  "components_instructions": {
+    "ui_library": "Use Shadcn components but strip the Vercel-look. Override with Glassmorphism classes.",
+    "icons": "Use 'lucide-react'. Size them elegantly, 1px strokeWidth where possible for a thinner, premium look.",
+    "charts": "Recharts. Use transparent backgrounds, soft lavender/pink lines with glow (drop-shadow on SVGs), no harsh grid lines.",
+    "testing": "All interactive elements MUST include data-testid (e.g., data-testid='start-focus-btn')."
+  },
+  "assets_and_media": {
+    "hero_universe_bg": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/b24624fd-e6a8-4d35-a6df-0231b85b2770/images/7bea9fbfca5ed634f5d742218151db3c1776dc86f3287ccf0bcdc1e584b46568.png",
+      "usage": "Main landing/dashboard background overlay with low opacity (30%)"
+    },
+    "memory_stars_bg": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/b24624fd-e6a8-4d35-a6df-0231b85b2770/images/75df61574b4adbc6732155555dff15ab86cc074d5c55e8365ad4483602beb1fa.png",
+      "usage": "Background for the Memory System (timeline/gallery) or AI Assistant chat area."
+    },
+    "ambient_focus_bg": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/b24624fd-e6a8-4d35-a6df-0231b85b2770/images/b797d6dc3761ba6239ef78b7ddfc871ed3a69a0385c70c7fb9db07dc8b9edf2b.png",
+      "usage": "Background for the Focus Environment (ambient sound view)."
+    },
+    "user_avatar": {
+      "url": "https://images.unsplash.com/photo-1619284522957-c67b9803e74b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNzl8MHwxfHNlYXJjaHwxfHx3b21hbiUyMHByb2ZpbGUlMjBjYWxtJTIwcG9ydHJhaXQlMjB0d2lsaWdodHxlbnwwfHx8fDE3NzUyMTc2MjV8MA&ixlib=rb-4.1.0&q=85",
+      "usage": "Profile picture in navigation or settings."
+    }
+  },
+  "critical_rules": [
+    "NEVER use generic placeholder image services.",
+    "NEVER use teal or neon colors.",
+    "ALWAYS ensure contrast text readability via text-shadow or solid overlays under text.",
+    "CREATE JS FILES (.js/.jsx), NOT TYPESCRIPT (.ts/.tsx)."
+  ]
+}

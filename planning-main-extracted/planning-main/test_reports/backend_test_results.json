@@ -1,0 +1,98 @@
+{
+  "timestamp": "2026-04-03T12:13:55.768301",
+  "total_tests": 18,
+  "passed_tests": 17,
+  "success_rate": 94.44444444444444,
+  "results": [
+    {
+      "test": "API Health Check",
+      "success": true,
+      "details": "Status: 200, Response: {\"message\":\"Welcome to Her Universe\"}"
+    },
+    {
+      "test": "Task Creation",
+      "success": true,
+      "details": "Created task with ID: 01add00a-9d84-49c2-ab78-03264692d974"
+    },
+    {
+      "test": "Task Read",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Task Update",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Task List",
+      "success": true,
+      "details": "Status: 200, Count: 1"
+    },
+    {
+      "test": "Memory Creation",
+      "success": false,
+      "details": "Status: 422, Response: {\"detail\":[{\"type\":\"missing\",\"loc\":[\"body\",\"memory\"],\"msg\":\"Field required\",\"input\":null,\"url\":\"https://errors.pydantic.dev/2.12/v/missing\"}]}"
+    },
+    {
+      "test": "Memory List",
+      "success": true,
+      "details": "Retrieved 0 memories"
+    },
+    {
+      "test": "Daily Analytics",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Weekly Analytics",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Monthly Analytics",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Mood Entry Creation",
+      "success": true,
+      "details": "Status: 200"
+    },
+    {
+      "test": "Mood Entry List",
+      "success": true,
+      "details": "Retrieved 3 mood entries"
+    },
+    {
+      "test": "File List",
+      "success": true,
+      "details": "Retrieved 0 files"
+    },
+    {
+      "test": "Calendar Tasks",
+      "success": true,
+      "details": "Retrieved 0 calendar tasks"
+    },
+    {
+      "test": "AI Chat",
+      "success": true,
+      "details": "AI responded with 1028 characters"
+    },
+    {
+      "test": "AI Suggestions",
+      "success": true,
+      "details": "Got 3 suggestions"
+    },
+    {
+      "test": "AI Motivation",
+      "success": true,
+      "details": "Got motivation message: Love that you\u2019re feeling positive\u2014perfect momentum..."
+    },
+    {
+      "test": "Task Cleanup",
+      "success": true,
+      "details": "Status: 200"
+    }
+  ]
+}
